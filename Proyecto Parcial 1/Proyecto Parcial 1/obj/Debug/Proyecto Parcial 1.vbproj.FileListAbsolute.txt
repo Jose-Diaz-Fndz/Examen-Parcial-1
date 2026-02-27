@@ -1,0 +1,12 @@
+C:\JOSÉ DÍAZ 24545\Proyecto Parcial 1\Proyecto Parcial 1\bin\Debug\Proyecto Parcial 1.exe.config
+C:\JOSÉ DÍAZ 24545\Proyecto Parcial 1\Proyecto Parcial 1\bin\Debug\Proyecto Parcial 1.exe
+C:\JOSÉ DÍAZ 24545\Proyecto Parcial 1\Proyecto Parcial 1\bin\Debug\Proyecto Parcial 1.pdb
+C:\JOSÉ DÍAZ 24545\Proyecto Parcial 1\Proyecto Parcial 1\bin\Debug\Proyecto Parcial 1.xml
+C:\JOSÉ DÍAZ 24545\Proyecto Parcial 1\Proyecto Parcial 1\obj\Debug\Proyecto Parcial 1.vbprojAssemblyReference.cache
+C:\JOSÉ DÍAZ 24545\Proyecto Parcial 1\Proyecto Parcial 1\obj\Debug\Proyecto_Parcial_1.Form1.resources
+C:\JOSÉ DÍAZ 24545\Proyecto Parcial 1\Proyecto Parcial 1\obj\Debug\Proyecto_Parcial_1.Resources.resources
+C:\JOSÉ DÍAZ 24545\Proyecto Parcial 1\Proyecto Parcial 1\obj\Debug\Proyecto Parcial 1.vbproj.GenerateResource.cache
+C:\JOSÉ DÍAZ 24545\Proyecto Parcial 1\Proyecto Parcial 1\obj\Debug\Proyecto Parcial 1.vbproj.CoreCompileInputs.cache
+C:\JOSÉ DÍAZ 24545\Proyecto Parcial 1\Proyecto Parcial 1\obj\Debug\Proyecto Parcial 1.exe
+C:\JOSÉ DÍAZ 24545\Proyecto Parcial 1\Proyecto Parcial 1\obj\Debug\Proyecto Parcial 1.xml
+C:\JOSÉ DÍAZ 24545\Proyecto Parcial 1\Proyecto Parcial 1\obj\Debug\Proyecto Parcial 1.pdb
